@@ -1,0 +1,15 @@
+{
+  "typename": "CutsequenceShowSubtitle",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "PRPOpCode.String"
+    },
+    {
+      "name": "field_1",
+      "typename": "PRPOpCode.Int32"
+    }
+  ],
+  "parent": "CutSequenceEvent"
+}

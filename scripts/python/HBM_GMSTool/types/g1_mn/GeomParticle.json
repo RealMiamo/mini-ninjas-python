@@ -1,0 +1,63 @@
+{
+  "typename": "GeomParticle",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_1",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_2",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_3",
+      "typename": "ZVector3F"
+    },
+    {
+      "name": "field_4",
+      "typename": "ZVector3F"
+    },
+    {
+      "name": "field_5",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_6",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_7",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_8",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_9",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_10",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_11",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_12",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_13",
+      "typename": "PRPOpCode.Bool"
+    }
+  ],
+  "parent": "ZEventBase"
+}

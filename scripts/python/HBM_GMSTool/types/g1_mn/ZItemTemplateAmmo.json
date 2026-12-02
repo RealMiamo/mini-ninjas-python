@@ -1,0 +1,51 @@
+{
+  "typename": "ZItemTemplateAmmo",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "property_70",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "property_74",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "property_78",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "property_7C",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "property_80",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "property_81",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "property_88",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "property_8C",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "DamageType",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "field_9",
+      "typename": "ZEnvSampler.UPDATE_FREQUENCY"
+    },
+    {
+      "name": "field_10",
+      "typename": "PRPOpCode.Int32"
+    }
+  ],
+  "parent": "ZItemTemplate"
+}

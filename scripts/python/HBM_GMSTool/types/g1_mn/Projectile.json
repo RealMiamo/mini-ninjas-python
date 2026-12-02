@@ -1,0 +1,47 @@
+{
+  "typename": "Projectile",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "field_1",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_2",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_3",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_4",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "field_5",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_6",
+      "typename": "ZVector3F"
+    },
+    {
+      "name": "field_7",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_8",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_9",
+      "typename": "PRPOpCode.Int32"
+    }
+  ],
+  "parent": "ZProjectileBase"
+}

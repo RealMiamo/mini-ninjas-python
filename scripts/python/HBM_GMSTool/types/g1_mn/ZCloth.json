@@ -1,0 +1,75 @@
+{
+  "typename": "ZCloth",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "property_10",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "property_14",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "CollisionType",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "WindType",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "property_20",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "property_2C",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "property_30",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "property_34",
+      "typename": "ZEnvSampler.UPDATE_FREQUENCY"
+    },
+    {
+      "name": "AnchorBoxes",
+      "typename": "ZEnvSampler.UPDATE_FREQUENCY"
+    },
+    {
+      "name": "CollisionPlanes",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "ClothConstraints",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_11",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_12",
+      "typename": "ZREFTAB32"
+    },
+    {
+      "name": "field_13",
+      "typename": "ZREFTAB32"
+    },
+    {
+      "name": "field_14",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_15",
+      "typename": "ZVector3F"
+    },
+    {
+      "name": "field_16",
+      "typename": "ZVector3F"
+    }
+  ],
+  "parent": "ZSTDOBJ"
+}

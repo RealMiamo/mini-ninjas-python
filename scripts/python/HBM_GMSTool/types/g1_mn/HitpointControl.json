@@ -1,0 +1,47 @@
+{
+  "typename": "HitpointControl",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_1",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_2",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "field_3",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_4",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_5",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_6",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "field_7",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_8",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_9",
+      "typename": "ZREFTAB32"
+    }
+  ],
+  "parent": "ZEventBase"
+}

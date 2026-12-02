@@ -1,0 +1,14 @@
+{
+  "typename": "ZWINDOW",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "property_50",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "property_54",
+      "typename": "ZGEOMREF"
+    }
+  ]
+}

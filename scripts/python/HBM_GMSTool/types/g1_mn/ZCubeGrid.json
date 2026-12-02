@@ -1,0 +1,11 @@
+{
+  "typename": "ZCubeGrid",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "SubBoxes",
+      "typename": "ZRawData"
+    }
+  ],
+  "parent": "ZSTDOBJ"
+}

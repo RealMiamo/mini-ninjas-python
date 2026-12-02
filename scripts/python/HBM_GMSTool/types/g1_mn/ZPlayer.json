@@ -1,0 +1,151 @@
+{
+  "typename": "ZPlayer",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "property_404",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_1",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "field_2",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_3",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_4",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_5",
+      "typename": "ZVector3F"
+    },
+    {
+      "name": "field_6",
+      "typename": "ZVector3F"
+    },
+    {
+      "name": "field_7",
+      "typename": "ZVector3F"
+    },
+    {
+      "name": "field_8",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_9",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_10",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_11",
+      "typename": "ZVector3F"
+    },
+    {
+      "name": "field_12",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_13",
+      "typename": "ZVector3F"
+    },
+    {
+      "name": "field_14",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_15",
+      "typename": "ZVector3F"
+    },
+    {
+      "name": "field_16",
+      "typename": "ZVector3F"
+    },
+    {
+      "name": "field_17",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_18",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_19",
+      "typename": "ZVector3F"
+    },
+    {
+      "name": "field_20",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_21",
+      "typename": "ZVector3F"
+    },
+    {
+      "name": "field_22",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "field_23",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_24",
+      "typename": "ZVector3F"
+    },
+    {
+      "name": "field_25",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_26",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_27",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_28",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_29",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_30",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_31",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_32",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_33",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_34",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_35",
+      "typename": "PRPOpCode.Bool"
+    }
+  ],
+  "parent": "ZLNKWHANDS"
+}

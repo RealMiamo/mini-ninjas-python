@@ -1,0 +1,35 @@
+{
+  "typename": "AnimSequence",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_1",
+      "typename": "ZREFTAB32"
+    },
+    {
+      "name": "field_2",
+      "typename": "ZREFTAB32"
+    },
+    {
+      "name": "field_3",
+      "typename": "ZREFTAB32"
+    },
+    {
+      "name": "field_4",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_5",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_6",
+      "typename": "ZREFTAB32"
+    }
+  ],
+  "parent": "ZEventBase"
+}

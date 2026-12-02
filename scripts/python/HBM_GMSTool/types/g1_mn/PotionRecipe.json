@@ -1,0 +1,43 @@
+{
+  "typename": "PotionRecipe",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "ZEnvSampler.UPDATE_FREQUENCY"
+    },
+    {
+      "name": "field_1",
+      "typename": "ZEnvSampler.UPDATE_FREQUENCY"
+    },
+    {
+      "name": "field_2",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_3",
+      "typename": "ZEnvSampler.UPDATE_FREQUENCY"
+    },
+    {
+      "name": "field_4",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_5",
+      "typename": "ZEnvSampler.UPDATE_FREQUENCY"
+    },
+    {
+      "name": "field_6",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_7",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_8",
+      "typename": "PRPOpCode.String"
+    }
+  ],
+  "parent": "ZEventBase"
+}

@@ -1,0 +1,27 @@
+{
+  "typename": "PostFilterSet",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "field_1",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_2",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_3",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_4",
+      "typename": "PRPOpCode.RawData"
+    }
+  ],
+  "parent": "ZEventBase"
+}

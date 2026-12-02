@@ -1,0 +1,27 @@
+{
+  "typename": "ZBaseCarCR",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "field_1",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "field_2",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "field_3",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "field_4",
+      "typename": "ZGEOMREF"
+    }
+  ],
+  "parent": "ZEventBase"
+}

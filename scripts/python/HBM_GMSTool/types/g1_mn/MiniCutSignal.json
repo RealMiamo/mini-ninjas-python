@@ -1,0 +1,11 @@
+{
+  "typename": "MiniCutSignal",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "ZREFTAB32"
+    }
+  ],
+  "parent": "ZEventBase"
+}

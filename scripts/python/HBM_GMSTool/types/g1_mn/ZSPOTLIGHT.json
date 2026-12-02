@@ -1,0 +1,11 @@
+{
+  "typename": "ZSPOTLIGHT",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "ZGEOMREF"
+    }
+  ],
+  "parent": "ZLIGHT"
+}

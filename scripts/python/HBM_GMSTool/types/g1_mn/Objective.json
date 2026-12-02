@@ -1,0 +1,19 @@
+{
+  "typename": "Objective",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "PRPOpCode.String"
+    },
+    {
+      "name": "field_1",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_2",
+      "typename": "PRPOpCode.Float32"
+    }
+  ],
+  "parent": "ZEventBase"
+}

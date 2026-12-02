@@ -1,0 +1,35 @@
+{
+  "typename": "ZProjectileBase",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_1",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "field_2",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "field_3",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_4",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_5",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_6",
+      "typename": "PRPOpCode.Int32"
+    }
+  ],
+  "parent": "ZEventBase"
+}

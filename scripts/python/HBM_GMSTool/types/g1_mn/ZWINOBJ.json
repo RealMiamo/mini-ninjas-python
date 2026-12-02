@@ -1,0 +1,51 @@
+{
+  "typename": "ZWINOBJ",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "property_7E",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "property_7F",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "Alignment",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "DrawMode",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "Type",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_5",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_6",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_7",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_8",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_9",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_10",
+      "typename": "PRPOpCode.RawData"
+    }
+  ],
+  "parent": "ZSTDOBJ"
+}

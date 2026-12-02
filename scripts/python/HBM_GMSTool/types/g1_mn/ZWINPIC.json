@@ -1,0 +1,31 @@
+{
+  "typename": "ZWINPIC",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "Width",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "Height",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "PicResourcePrim",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_3",
+      "typename": "ZVector3F"
+    },
+    {
+      "name": "field_4",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_5",
+      "typename": "PRPOpCode.RawData"
+    }
+  ],
+  "parent": "ZWINOBJ"
+}

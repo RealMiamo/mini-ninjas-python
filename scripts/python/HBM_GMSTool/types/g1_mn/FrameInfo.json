@@ -1,0 +1,26 @@
+{
+  "typename": "FrameInfo",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_1",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_2",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_3",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_4",
+      "typename": "PRPOpCode.Bool"
+    }
+  ]
+}

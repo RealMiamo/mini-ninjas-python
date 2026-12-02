@@ -1,0 +1,55 @@
+{
+  "typename": "ZSlider",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "property_94",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "property_98",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "property_9C",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "property_A0",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "property_B0",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "property_B8",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "Width",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_7",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "field_8",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "field_9",
+      "typename": "ZREFTAB32"
+    },
+    {
+      "name": "field_10",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_11",
+      "typename": "PRPOpCode.RawData"
+    }
+  ],
+  "parent": "ZCONTROL"
+}

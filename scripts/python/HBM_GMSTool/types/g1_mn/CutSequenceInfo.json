@@ -1,0 +1,47 @@
+{
+  "typename": "CutSequenceInfo",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "PRPOpCode.String"
+    },
+    {
+      "name": "field_1",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "field_2",
+      "typename": "ZREFTAB32"
+    },
+    {
+      "name": "field_3",
+      "typename": "PRPOpCode.String"
+    },
+    {
+      "name": "field_4",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_5",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_6",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "field_7",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_8",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_9",
+      "typename": "PRPOpCode.Bool"
+    }
+  ],
+  "parent": "ZEventBase"
+}

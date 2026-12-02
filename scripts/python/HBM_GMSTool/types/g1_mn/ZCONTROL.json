@@ -1,0 +1,86 @@
+{
+  "typename": "ZCONTROL",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "property_58",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "property_68",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "property_6C",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "property_70",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "property_74",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "property_79",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "property_7C",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "property_80",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "property_84",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "property_88",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "property_8C",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "property_90",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "Disabled",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "Visible",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_14",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_15",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_16",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_17",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_18",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_19",
+      "typename": "PRPOpCode.Bool"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "typename": "SmokeJumpBehaviourRout",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "field_1",
+      "typename": "ZREFTAB32"
+    },
+    {
+      "name": "field_2",
+      "typename": "PRPOpCode.Bool"
+    }
+  ],
+  "parent": "ZEventBase"
+}

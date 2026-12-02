@@ -1,0 +1,11 @@
+{
+  "typename": "ZItemAmmo",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "property_80",
+      "typename": "PRPOpCode.Int32"
+    }
+  ],
+  "parent": "ZItem"
+}

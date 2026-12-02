@@ -1,0 +1,10 @@
+{
+  "typename": "SpeedConst",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "PRPOpCode.Float32"
+    }
+  ]
+}

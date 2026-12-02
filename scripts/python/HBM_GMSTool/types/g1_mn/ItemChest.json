@@ -1,0 +1,183 @@
+{
+  "typename": "ItemChest",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_1",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_2",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_3",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_4",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_5",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_6",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_7",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_8",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_9",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_10",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_11",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_12",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_13",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_14",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_15",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_16",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_17",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_18",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_19",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_20",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_21",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_22",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_23",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_24",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_25",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_26",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_27",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_28",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_29",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_30",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_31",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_32",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_33",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_34",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_35",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_36",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_37",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_38",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_39",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_40",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_41",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_42",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_43",
+      "typename": "PRPOpCode.Int32"
+    }
+  ],
+  "parent": "ZEventBase"
+}

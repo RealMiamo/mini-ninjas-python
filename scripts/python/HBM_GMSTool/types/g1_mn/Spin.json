@@ -1,0 +1,31 @@
+{
+  "typename": "Spin",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "ZVector3F"
+    },
+    {
+      "name": "field_1",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_2",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_3",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_4",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_5",
+      "typename": "PRPOpCode.Bool"
+    }
+  ],
+  "parent": "ZEventBase"
+}

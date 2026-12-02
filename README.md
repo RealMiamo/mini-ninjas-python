@@ -15,7 +15,7 @@ Keep the folder layout: the apps find `scripts/python/` by walking up from their
 ## Running
 
 - Python 3 on Windows.
-- `pip install pywebview frida pillow keyboard numpy`
+- `pip install pywebview frida pillow keyboard numpy` (+ `imageio-ffmpeg` for the studio's video conversion)
 - Launcher: `python "apps/python/magic mod launcher/dev/HiroInvisMod.py"`
 - Mod Studio: `python "apps/python/mini ninjas model viewer/dev/src/mod_studio_app.py"`
 - Each app has a PyInstaller `.spec` to build an exe.
@@ -32,4 +32,6 @@ All addresses in the code are for the Steam PC `ninja.exe` (MD5 `4c252794572b1bb
 - **greyshim** — reverse engineering of the samurai AI's targeting, perception, team and combat-slot
   systems.
 - **[ReGlacier](https://github.com/ReGlacier)** — Glacier 1 tooling (HBM_GMSTool, BMEdit, ReHitman)
-  this work builds on.
+  this work builds on. `scripts/python/HBM_GMSTool/` is their
+  [HBM_GMSTool](https://github.com/ReGlacier/HBM_GMSTool), included with credit and small
+  Mini Ninjas changes — see its [CREDIT.md](scripts/python/HBM_GMSTool/CREDIT.md).

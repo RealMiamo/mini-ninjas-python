@@ -1,0 +1,19 @@
+{
+  "typename": "ZItemTemplateContainer",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "property_70",
+      "typename": "ZREFTAB32"
+    },
+    {
+      "name": "property_8C",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "property_90",
+      "typename": "PRPOpCode.Bool"
+    }
+  ],
+  "parent": "ZItemTemplate"
+}

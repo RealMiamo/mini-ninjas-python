@@ -1,0 +1,19 @@
+{
+  "typename": "ZGROUP",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "property_40",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "bLightShinesIn",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "bLightShinesOut",
+      "typename": "PRPOpCode.Bool"
+    }
+  ],
+  "parent": "ZGEOM"
+}

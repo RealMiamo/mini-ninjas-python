@@ -1,0 +1,11 @@
+{
+  "typename": "ZKerningFont",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "property_94",
+      "typename": "PRPOpCode.Int32"
+    }
+  ],
+  "parent": "ZTTFONT"
+}

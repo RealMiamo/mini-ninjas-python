@@ -1,0 +1,27 @@
+{
+  "typename": "CutSequenceCommand",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_1",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "field_2",
+      "typename": "PRPOpCode.String"
+    },
+    {
+      "name": "field_3",
+      "typename": "PRPOpCode.String"
+    },
+    {
+      "name": "field_4",
+      "typename": "PRPOpCode.Int32"
+    }
+  ],
+  "parent": "CutSequenceEvent"
+}

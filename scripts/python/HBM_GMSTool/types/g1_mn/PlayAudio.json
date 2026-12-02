@@ -1,0 +1,15 @@
+{
+  "typename": "PlayAudio",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "ZEnvSampler.UPDATE_FREQUENCY"
+    },
+    {
+      "name": "field_1",
+      "typename": "PRPOpCode.RawData"
+    }
+  ],
+  "parent": "ZEventBase"
+}

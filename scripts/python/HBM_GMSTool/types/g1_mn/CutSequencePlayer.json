@@ -1,0 +1,15 @@
+{
+  "typename": "CutSequencePlayer",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_1",
+      "typename": "PRPOpCode.RawData"
+    }
+  ],
+  "parent": "ZEventBase"
+}

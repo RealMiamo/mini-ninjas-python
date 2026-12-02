@@ -1,0 +1,71 @@
+{
+  "typename": "QRigidBody",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_1",
+      "typename": "ZVector3F"
+    },
+    {
+      "name": "field_2",
+      "typename": "ZVector3F"
+    },
+    {
+      "name": "field_3",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_4",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_5",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_6",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_7",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_8",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_9",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_10",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_11",
+      "typename": "ZEnvSampler.UPDATE_FREQUENCY"
+    },
+    {
+      "name": "field_12",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_13",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_14",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "field_15",
+      "typename": "PRPOpCode.Bool"
+    }
+  ],
+  "parent": "ZEventBase"
+}

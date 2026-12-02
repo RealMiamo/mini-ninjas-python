@@ -1,0 +1,35 @@
+{
+  "typename": "ZEnvSampler",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "property_C",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "property_10",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "property_14",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "property_18",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "property_1C",
+      "typename": "ZCOLOR"
+    },
+    {
+      "name": "UpdateFrequency",
+      "typename": "ZEnvSampler.UPDATE_FREQUENCY"
+    },
+    {
+      "name": "property_24",
+      "typename": "PRPOpCode.Bool"
+    }
+  ],
+  "parent": "ZSTDOBJ"
+}

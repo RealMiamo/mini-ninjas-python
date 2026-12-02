@@ -1,0 +1,47 @@
+{
+  "typename": "ItemStateCartridge",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_1",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_2",
+      "typename": "ZEnvSampler.UPDATE_FREQUENCY"
+    },
+    {
+      "name": "field_3",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_4",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_5",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_6",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_7",
+      "typename": "PRPOpCode.String"
+    },
+    {
+      "name": "field_8",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "field_9",
+      "typename": "PRPOpCode.Bool"
+    }
+  ],
+  "parent": "ZEventBase"
+}

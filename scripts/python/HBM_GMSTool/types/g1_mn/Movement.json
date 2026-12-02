@@ -1,0 +1,31 @@
+{
+  "typename": "Movement",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "ZREFTAB32"
+    },
+    {
+      "name": "field_1",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_2",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_3",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_4",
+      "typename": "ZEnvSampler.UPDATE_FREQUENCY"
+    },
+    {
+      "name": "field_5",
+      "typename": "PRPOpCode.Float32"
+    }
+  ],
+  "parent": "ZEventBase"
+}

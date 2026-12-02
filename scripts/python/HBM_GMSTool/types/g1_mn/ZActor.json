@@ -1,0 +1,11 @@
+{
+  "typename": "ZActor",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "property_580",
+      "typename": "ZREFTAB32"
+    }
+  ],
+  "parent": "ZLNKWHANDS"
+}

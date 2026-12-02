@@ -1,0 +1,19 @@
+{
+  "typename": "TeleportList",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_1",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_2",
+      "typename": "ZGEOMREF"
+    }
+  ],
+  "parent": "ZEventBase"
+}

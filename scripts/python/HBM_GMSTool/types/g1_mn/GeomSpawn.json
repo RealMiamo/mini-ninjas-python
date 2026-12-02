@@ -1,0 +1,39 @@
+{
+  "typename": "GeomSpawn",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "field_1",
+      "typename": "ZEnvSampler.UPDATE_FREQUENCY"
+    },
+    {
+      "name": "field_2",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_3",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_4",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_5",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_6",
+      "typename": "ZVector3F"
+    },
+    {
+      "name": "field_7",
+      "typename": "ZVector3F"
+    }
+  ],
+  "parent": "ZEventBase"
+}

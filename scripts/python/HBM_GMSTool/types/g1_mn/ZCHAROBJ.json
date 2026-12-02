@@ -1,0 +1,43 @@
+{
+  "typename": "ZCHAROBJ",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "property_90",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "Font",
+      "typename": "PRPOpCode.String"
+    },
+    {
+      "name": "Color",
+      "typename": "PRPOpCode.String"
+    },
+    {
+      "name": "field_3",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_4",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_5",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_6",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_7",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "field_8",
+      "typename": "PRPOpCode.RawData"
+    }
+  ],
+  "parent": "ZWINOBJ"
+}

@@ -1,0 +1,15 @@
+{
+  "typename": "FartBossRoomRout",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "field_1",
+      "typename": "ZGEOMREF"
+    }
+  ],
+  "parent": "ZEventBase"
+}

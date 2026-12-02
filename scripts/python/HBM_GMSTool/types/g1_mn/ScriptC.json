@@ -1,0 +1,11 @@
+{
+  "typename": "ScriptC",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "PRPOpCode.RawData"
+    }
+  ],
+  "parent": "ZEventBase"
+}

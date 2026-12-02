@@ -1,0 +1,83 @@
+{
+  "typename": "ZItemTemplateWeapon",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "property_70",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "ShootMode",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "WeaponType",
+      "typename": "ZEnvSampler.UPDATE_FREQUENCY"
+    },
+    {
+      "name": "property_A4",
+      "typename": "ZREFTAB32"
+    },
+    {
+      "name": "property_C0",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "property_C4",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "property_C8",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "property_CC",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "property_D0",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "property_D4",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "property_D8",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "property_DC",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "property_DD",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "property_DE",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "property_E0",
+      "typename": "ZREFTAB32"
+    },
+    {
+      "name": "property_FC",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "property_100",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "property_104",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_18",
+      "typename": "ZGEOMREF"
+    }
+  ],
+  "parent": "ZItemTemplate"
+}

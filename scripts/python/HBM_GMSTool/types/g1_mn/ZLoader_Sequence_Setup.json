@@ -1,0 +1,15 @@
+{
+  "typename": "ZLoader_Sequence_Setup",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "LoaderSequenceFileName",
+      "typename": "ZFILENAME"
+    },
+    {
+      "name": "RefObjectsList",
+      "typename": "ZREFTAB32"
+    }
+  ],
+  "parent": "ZSTDOBJ"
+}

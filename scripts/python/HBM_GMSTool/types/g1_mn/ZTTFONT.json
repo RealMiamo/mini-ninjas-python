@@ -1,0 +1,10 @@
+{
+  "typename": "ZTTFONT",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "DataHandle",
+      "typename": "PRPOpCode.Int32"
+    }
+  ]
+}

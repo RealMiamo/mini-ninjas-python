@@ -1,0 +1,39 @@
+{
+  "typename": "ZENVIRONMENT",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "AmbientEnable",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "CharacterLight",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "CharacterShadow",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "FogEnable",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "property_24",
+      "typename": "ZCOLOR"
+    },
+    {
+      "name": "property_28",
+      "typename": "ZCOLOR"
+    },
+    {
+      "name": "property_2C",
+      "typename": "ZCOLOR"
+    },
+    {
+      "name": "property_30",
+      "typename": "ZCOLOR"
+    }
+  ],
+  "parent": "ZLIGHT"
+}

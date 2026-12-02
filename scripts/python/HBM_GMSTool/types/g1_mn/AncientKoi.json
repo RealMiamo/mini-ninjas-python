@@ -1,0 +1,10 @@
+{
+  "typename": "AncientKoi",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "ZGEOMREF"
+    }
+  ]
+}

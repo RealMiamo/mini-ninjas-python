@@ -1,0 +1,31 @@
+{
+  "typename": "FlankingBehaviourRout",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_1",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "field_2",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "field_3",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_4",
+      "typename": "ZREFTAB32"
+    },
+    {
+      "name": "field_5",
+      "typename": "PRPOpCode.Bool"
+    }
+  ],
+  "parent": "ZEventBase"
+}

@@ -1,0 +1,15 @@
+{
+  "typename": "Audio_Definitions",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_1",
+      "typename": "PRPOpCode.RawData"
+    }
+  ],
+  "parent": "ZEventBase"
+}

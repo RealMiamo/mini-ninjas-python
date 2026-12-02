@@ -1,0 +1,11 @@
+{
+  "typename": "ZEditorMasterInstance",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "PRPOpCode.RawData"
+    }
+  ],
+  "parent": "ZGEOM"
+}

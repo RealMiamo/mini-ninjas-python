@@ -1,0 +1,11 @@
+{
+  "typename": "ZBackdrop",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "GeomList",
+      "typename": "ZREFTAB32"
+    }
+  ],
+  "parent": "ZROOM"
+}

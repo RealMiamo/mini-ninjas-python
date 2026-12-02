@@ -1,0 +1,11 @@
+{
+  "typename": "WarlordBead",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "ZEnvSampler.UPDATE_FREQUENCY"
+    }
+  ],
+  "parent": "BoidController"
+}

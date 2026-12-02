@@ -1,0 +1,11 @@
+{
+  "typename": "CutSequenceEvent",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "PRPOpCode.Int32"
+    }
+  ],
+  "parent": "ZEventBase"
+}

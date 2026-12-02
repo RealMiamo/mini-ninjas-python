@@ -1,0 +1,11 @@
+{
+  "typename": "ZLIST",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "GeomList",
+      "typename": "ZREFTAB32"
+    }
+  ],
+  "parent": "ZGEOM"
+}

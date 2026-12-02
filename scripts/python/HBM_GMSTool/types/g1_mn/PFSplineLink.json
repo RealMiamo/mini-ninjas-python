@@ -1,0 +1,19 @@
+{
+  "typename": "PFSplineLink",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "ZEnvSampler.UPDATE_FREQUENCY"
+    },
+    {
+      "name": "field_1",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "field_2",
+      "typename": "ZGEOMREF"
+    }
+  ],
+  "parent": "ZEventBase"
+}

@@ -1,0 +1,63 @@
+{
+  "typename": "SoundLimiterFade",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "property_2C",
+      "typename": "ZREFTAB32"
+    },
+    {
+      "name": "property_30",
+      "typename": "ZREFTAB32"
+    },
+    {
+      "name": "property_34",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "property_38",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "property_3C",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "property_47",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_6",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_7",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_8",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_9",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_10",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_11",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_12",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_13",
+      "typename": "PRPOpCode.RawData"
+    }
+  ],
+  "parent": "ZEventBase"
+}

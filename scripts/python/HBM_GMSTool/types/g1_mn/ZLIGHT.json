@@ -1,0 +1,27 @@
+{
+  "typename": "ZLIGHT",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "ParentBound",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "ExcludeList",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "StaticShadowList",
+      "typename": "ZREFTAB32"
+    },
+    {
+      "name": "field_3",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_4",
+      "typename": "ZREFTAB32"
+    }
+  ],
+  "parent": "ZGEOM"
+}

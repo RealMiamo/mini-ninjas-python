@@ -1,0 +1,11 @@
+{
+  "typename": "Butterfly",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "PRPOpCode.Float32"
+    }
+  ],
+  "parent": "ZEventBase"
+}

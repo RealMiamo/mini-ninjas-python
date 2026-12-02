@@ -1,0 +1,71 @@
+{
+  "typename": "VertAnim",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_1",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_2",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_3",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_4",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_5",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_6",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_7",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_8",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_9",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_10",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_11",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_12",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_13",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_14",
+      "typename": "ZEnvSampler.UPDATE_FREQUENCY"
+    },
+    {
+      "name": "field_15",
+      "typename": "PRPOpCode.Bool"
+    }
+  ],
+  "parent": "ZEventBase"
+}

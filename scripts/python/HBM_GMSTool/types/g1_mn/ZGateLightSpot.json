@@ -1,0 +1,23 @@
+{
+  "typename": "ZGateLightSpot",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "Type",
+      "typename": "ZEnvSampler.UPDATE_FREQUENCY"
+    },
+    {
+      "name": "property_20",
+      "typename": "ZREFTAB32"
+    },
+    {
+      "name": "Filter",
+      "typename": "ZEnvSampler.UPDATE_FREQUENCY"
+    },
+    {
+      "name": "property_40",
+      "typename": "ZREFTAB32"
+    }
+  ],
+  "parent": "ZSPOTLIGHT"
+}

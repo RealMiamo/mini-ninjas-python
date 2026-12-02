@@ -1,0 +1,43 @@
+{
+  "typename": "ZAllocMany",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "property_48",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "property_54",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "property_56",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "property_58",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_4",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_5",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_6",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_7",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "field_8",
+      "typename": "PRPOpCode.Bool"
+    }
+  ],
+  "parent": "ZGROUP"
+}

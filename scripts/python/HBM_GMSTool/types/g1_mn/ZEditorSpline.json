@@ -1,0 +1,15 @@
+{
+  "typename": "ZEditorSpline",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "PointData",
+      "typename": "ZRawData"
+    },
+    {
+      "name": "DebugObject",
+      "typename": "ZGEOMREF"
+    }
+  ],
+  "parent": "ZSTDOBJ"
+}

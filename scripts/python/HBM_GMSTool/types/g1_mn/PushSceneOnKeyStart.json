@@ -1,0 +1,11 @@
+{
+  "typename": "PushSceneOnKeyStart",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "PRPOpCode.String"
+    }
+  ],
+  "parent": "ZEventBase"
+}

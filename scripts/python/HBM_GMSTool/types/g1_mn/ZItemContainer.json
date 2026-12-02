@@ -1,0 +1,15 @@
+{
+  "typename": "ZItemContainer",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "property_88",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_1",
+      "typename": "ZREFTAB32"
+    }
+  ],
+  "parent": "ZItem"
+}

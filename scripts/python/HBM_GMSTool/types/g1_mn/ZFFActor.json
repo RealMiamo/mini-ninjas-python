@@ -1,0 +1,27 @@
+{
+  "typename": "ZFFActor",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "ZEnvSampler.UPDATE_FREQUENCY"
+    },
+    {
+      "name": "field_1",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "field_2",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_3",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "field_4",
+      "typename": "ZVector3F"
+    }
+  ],
+  "parent": "ZActor"
+}

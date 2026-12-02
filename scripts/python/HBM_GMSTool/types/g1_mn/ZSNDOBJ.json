@@ -1,0 +1,23 @@
+{
+  "typename": "ZSNDOBJ",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "Sound",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_1",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_2",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_3",
+      "typename": "PRPOpCode.Bool"
+    }
+  ],
+  "parent": "ZSTDOBJ"
+}

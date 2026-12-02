@@ -1,0 +1,35 @@
+{
+  "typename": "CCameraBox",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "ZEnvSampler.UPDATE_FREQUENCY"
+    },
+    {
+      "name": "field_1",
+      "typename": "ZEnvSampler.UPDATE_FREQUENCY"
+    },
+    {
+      "name": "field_2",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "field_3",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_4",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_5",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "field_6",
+      "typename": "ZGEOMREF"
+    }
+  ],
+  "parent": "ZEventBase"
+}

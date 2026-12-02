@@ -1,0 +1,23 @@
+{
+  "typename": "PlayerInputFilter",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "ZEnvSampler.UPDATE_FREQUENCY"
+    },
+    {
+      "name": "field_1",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_2",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_3",
+      "typename": "ZREFTAB32"
+    }
+  ],
+  "parent": "ZEventBase"
+}

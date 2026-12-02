@@ -1,0 +1,27 @@
+{
+  "typename": "CheckVisible",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_1",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_2",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_3",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_4",
+      "typename": "PRPOpCode.Float32"
+    }
+  ],
+  "parent": "ZEventBase"
+}

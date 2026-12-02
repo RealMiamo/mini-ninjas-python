@@ -1,0 +1,27 @@
+{
+  "typename": "PhysicsEffect",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_1",
+      "typename": "ZVector3F"
+    },
+    {
+      "name": "field_2",
+      "typename": "ZEnvSampler.UPDATE_FREQUENCY"
+    },
+    {
+      "name": "field_3",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_4",
+      "typename": "PRPOpCode.Bool"
+    }
+  ],
+  "parent": "ZEventBase"
+}

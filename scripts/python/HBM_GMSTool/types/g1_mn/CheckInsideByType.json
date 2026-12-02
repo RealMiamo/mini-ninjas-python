@@ -1,0 +1,39 @@
+{
+  "typename": "CheckInsideByType",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_1",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_2",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_3",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_4",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_5",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_6",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_7",
+      "typename": "ZGEOMREF"
+    }
+  ],
+  "parent": "ZEventBase"
+}

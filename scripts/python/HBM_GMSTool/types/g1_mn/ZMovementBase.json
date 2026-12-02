@@ -1,0 +1,42 @@
+{
+  "typename": "ZMovementBase",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_1",
+      "typename": "ZVector3F"
+    },
+    {
+      "name": "field_2",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_3",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_4",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_5",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_6",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_7",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_8",
+      "typename": "PRPOpCode.Bool"
+    }
+  ]
+}

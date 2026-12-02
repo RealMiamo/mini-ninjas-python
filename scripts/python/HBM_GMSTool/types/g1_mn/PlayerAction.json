@@ -1,0 +1,31 @@
+{
+  "typename": "PlayerAction",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "field_1",
+      "typename": "ZREFTAB32"
+    },
+    {
+      "name": "field_2",
+      "typename": "ZREFTAB32"
+    },
+    {
+      "name": "field_3",
+      "typename": "ZREFTAB32"
+    },
+    {
+      "name": "field_4",
+      "typename": "PRPOpCode.String"
+    },
+    {
+      "name": "field_5",
+      "typename": "PRPOpCode.String"
+    }
+  ],
+  "parent": "ZEventBase"
+}

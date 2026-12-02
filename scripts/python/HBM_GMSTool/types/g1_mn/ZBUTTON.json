@@ -1,0 +1,15 @@
+{
+  "typename": "ZBUTTON",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "InitialState",
+      "typename": "ZBUTTON.EInitialState"
+    },
+    {
+      "name": "ButtonType",
+      "typename": "ZEnvSampler.UPDATE_FREQUENCY"
+    }
+  ],
+  "parent": "ZCONTROL"
+}

@@ -1,0 +1,15 @@
+{
+  "typename": "PhysicsTest",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "field_0",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_1",
+      "typename": "ZVector3F"
+    }
+  ],
+  "parent": "ZEventBase"
+}

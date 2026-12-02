@@ -1,0 +1,143 @@
+{
+  "typename": "ZCAMERA",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "property_44",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "property_48",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "property_4C",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "property_54",
+      "typename": "ZVector3F"
+    },
+    {
+      "name": "property_58",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "property_5C",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "AspectRatioParams",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "DisableGates",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "FogEnabled",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "FOV",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "WinPos",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "TargetSubWindow",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "WindowListPrio",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "BackColor",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_14",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_15",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_16",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_17",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_18",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_19",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "field_20",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_21",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_22",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_23",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_24",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_25",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_26",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_27",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_28",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_29",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_30",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_31",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_32",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_33",
+      "typename": "PRPOpCode.Bool"
+    }
+  ],
+  "parent": "ZGEOM"
+}

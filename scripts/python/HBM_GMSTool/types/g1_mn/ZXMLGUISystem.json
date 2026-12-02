@@ -1,0 +1,19 @@
+{
+  "typename": "ZXMLGUISystem",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "Resources",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "Font",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "field_2",
+      "typename": "PRPOpCode.RawData"
+    }
+  ],
+  "parent": "ZEventBase"
+}

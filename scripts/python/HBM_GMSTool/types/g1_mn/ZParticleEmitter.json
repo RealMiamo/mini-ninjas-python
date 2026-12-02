@@ -1,0 +1,199 @@
+{
+  "typename": "ZParticleEmitter",
+  "kind": "TypeKind.COMPLEX",
+  "properties": [
+    {
+      "name": "property_10",
+      "typename": "ZVector3F"
+    },
+    {
+      "name": "property_1C",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "property_20",
+      "typename": "ZVector3F"
+    },
+    {
+      "name": "property_2C",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "property_30",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "property_34",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "property_38",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "property_3C",
+      "typename": "ZVector3F"
+    },
+    {
+      "name": "property_48",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "property_4C",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "property_50",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "property_54",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "property_58",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "property_5C",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "property_60",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "property_64",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "property_68",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "property_6C",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "property_6D",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "property_6E",
+      "typename": "ZEnvSampler.UPDATE_FREQUENCY"
+    },
+    {
+      "name": "IsGlobal",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "bHide",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "bLighting",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "bAutoStart",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "bDeactivate",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "szParticleTemplateName",
+      "typename": "ZCOLOR"
+    },
+    {
+      "name": "field_26",
+      "typename": "ZREFTAB32"
+    },
+    {
+      "name": "field_27",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_28",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_29",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_30",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_31",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_32",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_33",
+      "typename": "PRPOpCode.Bool"
+    },
+    {
+      "name": "field_34",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_35",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_36",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_37",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_38",
+      "typename": "PRPOpCode.RawData"
+    },
+    {
+      "name": "field_39",
+      "typename": "ZVector3F"
+    },
+    {
+      "name": "field_40",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "field_41",
+      "typename": "PRPOpCode.Int32"
+    },
+    {
+      "name": "field_42",
+      "typename": "ZVector3F"
+    },
+    {
+      "name": "field_43",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_44",
+      "typename": "ZGEOMREF"
+    },
+    {
+      "name": "field_45",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_46",
+      "typename": "PRPOpCode.Float32"
+    },
+    {
+      "name": "field_47",
+      "typename": "PRPOpCode.Float32"
+    }
+  ],
+  "parent": "ZSTDOBJ"
+}
