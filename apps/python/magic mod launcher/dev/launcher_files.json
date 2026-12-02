@@ -1,0 +1,27 @@
+{
+ "version": "2.1",
+ "dirs": {
+  "runtime": [
+   "daynight_night_mips.bin",
+   "dev_console.js",
+   "dev_console.py",
+   "dev_console_draw.c",
+   "dev_console_overlay.py",
+   "runtime_hooks.py",
+   "tpf_hash_db.json"
+  ]
+ },
+ "legacy_cleaned": true,
+ "app": "launcher",
+ "files": [
+  "Mini Ninjas Magic Mod Launcher.exe",
+  "ReadMe.txt",
+  "runtime/daynight_night_mips.bin",
+  "runtime/dev_console.js",
+  "runtime/dev_console.py",
+  "runtime/dev_console_draw.c",
+  "runtime/dev_console_overlay.py",
+  "runtime/runtime_hooks.py",
+  "runtime/tpf_hash_db.json"
+ ]
+}

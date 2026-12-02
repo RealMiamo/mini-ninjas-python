@@ -1,0 +1,27 @@
+BLOCK = '        # Baked platform: hand the console its EXACT position so the collision registration can\n        # find it without a memory scan (a scan cost 26s by vtable / 4.7s by position -- that was\n        # the "freeze after loading"). Rounding these floats breaks the match silently.\n        pp = saved.get("platform_pos")\n        if pp and len(pp) == 3:\n            try:\n                api.dc_run_cmd("spawn platform %.7f %.7f %.7f %d"\n                               % (pp[0], pp[1], pp[2], saved.get("platform_prim", 14219)))\n                _log("  Baked platform at %s (fast lookup armed)" % ([round(v) for v in pp],))\n            except Exception as e:\n                _log(f"  platform_pos restore failed: {e}")\n        # spawn point: without this a saved point never applied and the player always arrived at the\n        # level\'s own start.\n        sp = saved.get("spawn_point")\n        if sp and len(sp) == 3:\n            try:\n                api.dc_run_cmd("spawn point %f %f %f" % (sp[0], sp[1], sp[2]))\n                _log("  Restored spawn point = %s" % ([round(v) for v in sp],))\n            except Exception as e:\n                _log(f"  spawn point restore failed: {e}")\n\n        # Tell the console which custom scenes exist, and WHERE. A scene\'s folder is an internal id\n        # that is no longer derived from its name, so the console cannot work the path out alone --\n        # without this map `load scene1` would look in the wrong folder.\n        try:\n            import re as _re\n            gdir = os.path.dirname(args.game_exe) if args.game_exe else None\n            loc = os.path.join(gdir, "Scenes", "Locations") if gdir else None\n            found = []\n            if loc and os.path.isdir(loc):\n                for code in sorted(os.listdir(loc)):\n                    if _re.match(r"^C\\d\\d$", code, _re.I):        # shipped chapters\n                        continue\n                    d = os.path.join(loc, code)\n                    if not os.path.isdir(d):\n                        continue\n                    for f in sorted(os.listdir(d)):\n                        if f.lower().endswith(".zip"):\n                            stem = os.path.splitext(f)[0]\n                            found.append({"n": stem,\n                                          "p": "Locations" + chr(92) + code + chr(92) + stem + ".gms"})\n            if found:\n                def _push(items=list(found)):\n                    time.sleep(20.0)             # not during startup; nothing needs it until typed\n                    try:\n                        api.dc_set_custom_levels(items)\n                        _log("  Custom scenes: %s" % ", ".join(x["n"] for x in items))\n                    except Exception as e:\n                        _log(f"  custom level list failed: {e}")\n                threading.Thread(target=_push, daemon=True).start()\n        except Exception as e:\n            _log(f"  custom level scan failed: {e}")\n\n        # Build & Play: drop straight into the scene being edited. WAIT for a scene to exist first --\n        # `load` calls ChangeLevel, and calling that during startup, before the game has built one,\n        # takes it down. dc_scene_ready reports the engine\'s own main-room pointer, null until a\n        # scene has finished loading.\n        if args.play_level:\n            def _autoload(name=args.play_level):\n                deadline = time.time() + 120\n                while time.time() < deadline:\n                    try:\n                        if (api.dc_scene_ready() or {}).get("ready"):\n                            break\n                    except Exception:\n                        pass\n                    time.sleep(0.5)\n                else:\n                    _log(f"  Build & Play: no scene after 120s, loading {name} anyway")\n                time.sleep(1.0)\n                try:\n                    api.dc_run_cmd("load %s" % name)\n                    _log(f"  Build & Play: loading {name}")\n                except Exception as e:\n                    _log(f"  Build & Play load failed: {e}")\n            threading.Thread(target=_autoload, daemon=True).start()\n\n'
+import io
+p = r"runtime_hooks.py"
+s = io.open(p, encoding="utf-8").read()
+assert "--play-level" not in s, "already applied"
+s = s.replace("import argparse, json, math, os, struct, subprocess, sys, time, traceback, zipfile",
+              "import argparse, json, math, os, struct, subprocess, sys, threading, time, traceback, zipfile", 1)
+s = s.replace('    ap.add_argument("--process", default="ninja.exe")',
+              '    ap.add_argument("--play-level", default=None,
+'
+              '                    help="Once a scene is up, load this level automatically. "
+'
+              '                         "Used by Mod Studio Build & Play.")
+'
+              '    ap.add_argument("--process", default="ninja.exe")', 1)
+old_guard = """    if not (args.fov or args.pov or args.nohud or args.c01_followers_display"""
+s = s.replace(old_guard,
+              "    if args.play_level:
+        args.dev_console = True    # the load command lives in the console
+"
+              + old_guard, 1)
+anchor = '        if saved.get("fov") is not None:'
+assert s.count(anchor) == 1
+s = s.replace(anchor, BLOCK + anchor, 1)
+io.open(p, "w", encoding="utf-8").write(s)
+import ast; ast.parse(io.open(p, encoding="utf-8").read())
+print("re-applied")

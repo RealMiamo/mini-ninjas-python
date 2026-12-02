@@ -1,0 +1,24 @@
+# build output
+__pycache__/
+*.pyc
+build/
+dist/
+
+# never commit game files or built programs
+*.exe
+*.dll
+*.pdb
+*.zip
+*.prm
+*.tex
+*.anm
+*.gms
+*.prp
+
+# per-machine settings and logs
+*.log
+config.json
+mod_studio_settings.json
+ModdedGame/
+mods/
+game assets/

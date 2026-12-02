@@ -1,0 +1,187 @@
+{
+ "version": 1,
+ "entries": {
+  "Cartoon.zip": {
+   "size": 297,
+   "mtime": 1792272331397802700,
+   "presets": {
+    "Cartoon": {
+     "values": {
+      "v4SpecularPower": 45.5,
+      "vSpecularLevel": 3.212121212121212,
+      "fRimLightPower": 10.080808080808081,
+      "fRimLightStrength": 4,
+      "g_vBoneShadowMultiplier": 0.9797979797979798
+     },
+     "author": "Miamo",
+     "modified_by": "",
+     "source": "",
+     "gb": {},
+     "thumb": ""
+    }
+   }
+  },
+  "cartoon2 (Miamo).zip": {
+   "size": 13057,
+   "mtime": 1792272331399044700,
+   "presets": {
+    "cartoon2 (Miamo)": {
+     "values": {
+      "v4SpecularPower": 45.5,
+      "vSpecularLevel": 3.212121212121212,
+      "fRimLightPower": 10.080808080808081,
+      "fRimLightStrength": 4,
+      "g_vBoneShadowMultiplier": 0.9797979797979798,
+      "v4LightColor": 1,
+      "v4SpecularColor": 3,
+      "vReflectionLevel": 1.5,
+      "v4DiffuseColor": 1,
+      "v4IlluminationColor": 1
+     },
+     "author": "Miamo",
+     "modified_by": "",
+     "source": "https://gamebanana.com/mods/713554",
+     "gb": {
+      "id": 713554,
+      "name": "Cartoon 2 Shader",
+      "submitter": "mini ninjas modding",
+      "description": "this is a test",
+      "url": "https://gamebanana.com/mods/713554"
+     },
+     "thumb": "1"
+    }
+   }
+  },
+  "cartoon2.zip": {
+   "size": 347,
+   "mtime": 1792272331400546700,
+   "presets": {
+    "cartoon2": {
+     "values": {
+      "v4SpecularPower": 45.5,
+      "vSpecularLevel": 3.212121212121212,
+      "fRimLightPower": 10.080808080808081,
+      "fRimLightStrength": 4,
+      "g_vBoneShadowMultiplier": 0.9797979797979798,
+      "v4LightColor": 1,
+      "v4SpecularColor": 3,
+      "vReflectionLevel": 1.5,
+      "v4DiffuseColor": 1,
+      "v4IlluminationColor": 1
+     },
+     "author": "Miamo",
+     "modified_by": "",
+     "source": "",
+     "gb": {},
+     "thumb": ""
+    }
+   }
+  },
+  "cartoon3.zip": {
+   "size": 355,
+   "mtime": 1792272331401050100,
+   "presets": {
+    "cartoon3": {
+     "values": {
+      "v4SpecularPower": 45.5,
+      "vSpecularLevel": 3.212121212121212,
+      "fRimLightPower": 10.080808080808081,
+      "fRimLightStrength": 4,
+      "g_vBoneShadowMultiplier": 0.9797979797979798,
+      "v4LightColor": 1,
+      "v4SpecularColor": 3,
+      "vReflectionLevel": 1.5,
+      "v4DiffuseColor": 0.9393939393939394,
+      "v4IlluminationColor": 2.080808080808081
+     },
+     "author": "Miamo",
+     "modified_by": "",
+     "source": "",
+     "gb": {},
+     "thumb": ""
+    }
+   }
+  },
+  "cartoon4.zip": {
+   "size": 390,
+   "mtime": 1792272331403056400,
+   "presets": {
+    "cartoon4": {
+     "values": {
+      "v4SpecularPower": 45.5,
+      "vSpecularLevel": 3.212121212121212,
+      "fRimLightPower": 10.080808080808081,
+      "fRimLightStrength": 4,
+      "g_vBoneShadowMultiplier": 0.9797979797979798,
+      "v4SpecularColor": 1.5,
+      "vReflectionLevel": 1.5,
+      "v4DiffuseColor": 1,
+      "ALPHAREF_GLOSS": 0,
+      "vFogSettings": 1,
+      "glowStrength": 1,
+      "lightWorld": 1,
+      "v4Opacity": 1,
+      "v4IlluminationColor": 1
+     },
+     "author": "Miamo",
+     "modified_by": "",
+     "source": "",
+     "gb": {},
+     "thumb": ""
+    }
+   }
+  },
+  "hidden realism.zip": {
+   "size": 709109,
+   "mtime": 1792272331425828600,
+   "presets": {
+    "hidden realism": {
+     "values": {
+      "v4SpecularPower": 100,
+      "vSpecularLevel": 2,
+      "fRimLightPower": 16,
+      "fRimLightStrength": 1,
+      "g_vBoneShadowMultiplier": 1,
+      "v4LightColor": 1,
+      "v4SpecularColor": 3,
+      "vReflectionLevel": 1
+     },
+     "author": "Miamo",
+     "modified_by": "",
+     "source": "",
+     "gb": {},
+     "thumb": "1"
+    }
+   }
+  },
+  "water.zip": {
+   "size": 364,
+   "mtime": 1792272331425828600,
+   "presets": {
+    "water": {
+     "values": {
+      "v4SpecularPower": 100,
+      "vSpecularLevel": 2,
+      "fRimLightPower": 16,
+      "fRimLightStrength": 1,
+      "g_vBoneShadowMultiplier": 1,
+      "v4SpecularColor": 1,
+      "vReflectionLevel": 1,
+      "v4DiffuseColor": 1,
+      "ALPHAREF_GLOSS": 255,
+      "vFogSettings": 1,
+      "glowStrength": 1,
+      "lightWorld": 1,
+      "v4Opacity": 1,
+      "v4IlluminationColor": 1
+     },
+     "author": "Miamo",
+     "modified_by": "",
+     "source": "",
+     "gb": {},
+     "thumb": ""
+    }
+   }
+  }
+ }
+}
