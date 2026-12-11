@@ -62,7 +62,7 @@ APPS = {
         # well: Windows is case-insensitive, so both spellings resolve to the same file, seeding
         # recorded it twice, and the spelling the package did not carry was then scheduled for
         # deletion -- which would have written the ReadMe and deleted it in the same install.
-        # tools/ is the C# overlay and its injector (MiniNinjasOverlay.dll, mninject.exe,
+        # tools/ is the C# overlay, its starter and the dinput8 proxy it places beside the game (MiniNinjasOverlay.dll, mninject.exe, mn_dinput8.dll,
         # mnmods.exe). It MUST be here: without it an update installs the new launcher exe and
         # refuses every file in tools/ as "not part of the launcher", leaving an install with no
         # in-game console, no achievement popup and no overlay at all -- and saying so only in the
