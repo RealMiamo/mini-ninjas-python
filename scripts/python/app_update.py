@@ -71,8 +71,10 @@ APPS = {
         # here for the same reason tools/ had to be: without it every one of its ~257 files is
         # refused as "not part of the launcher" and the install ends up with a launcher that cannot
         # open on exactly the PCs the engine was bundled for.
+        # banners/ (2026-12-14) are the pictures a profile can show, separate from the window's background/ wallpapers;
+        # a profile keeps only the file's name, so every launcher has to carry the same set.
         "owns": {"Mini Ninjas Magic Mod Launcher.exe", "ReadMe.txt", "runtime",
-                 "changelog", "background", "logo", "fixes", "tools", "webview2"},
+                 "changelog", "background", "banners", "logo", "fixes", "tools", "webview2"},
         # ...and add_only, so a later release that does NOT carry the engine cannot delete the copy
         # a user already has. Per-folder delete scoping would mostly cover this, but the engine is
         # the one thing whose removal makes the launcher unopenable, so it is stated outright.
