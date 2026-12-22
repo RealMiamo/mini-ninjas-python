@@ -433,3 +433,44 @@ palette extended to slots 41-53 (records 30-42). Records 30-40 = head-parented d
 MEMORY.md hit its size limit, so that entry was shortened. The original hook, in full:
 
     - [ANM format — FULLY DECODED, VALUES INCLUDED](../../../../../Tools/docs/formats/anm_format.md) — ⚠ the "value packing is still TODO" note was STALE: `Tools/anm_clip_decode.decode_rot_key` is a verified smallest-3 decoder (hdr byte: nbits=(h>>3)&0x1f, dropped=h&3, flag=(h>>2)&1; scale 1/((1<<(nbits-1))-1); flag=1 constant track, flag=0 base+per-key deltas with 5-bit widths), "100% match vs live game FUN_00590710"
+
+## 2026-12-15: THE WHOLE RULE, and the track array really starts at clip+0x24
+
+Two corrections that supersede the 2026-07 sections above. In the C# Mod Studio: io/Anim.cs, io/Rig.cs.
+
+- **Track array = clip+0x24** (not +0x38), the same 0x14 record with boneId last, count = u32 @+0x1c. Reading from +0x38
+  skipped the FIRST track and read one row of something else at the end. The first track is **GROUND (id 57)** in almost
+  every clip: how the character travels (forward = -z, cm) and turns. In an upper-body clip ("UB") it is SPINE.
+- After them: count @+0x20 rows of 12 bytes (timeOff, valueOff, number) = one float per key, numbers 16 and 35 to 43: the
+  scalar parameter tracks (ZParamAnim), no bones. Then 0x24 zero bytes, then the streams.
+- **The pose needs no constants.** Track rotation = the bone's own rotation on its parent, track position = its own place on
+  its parent; they replace the skeleton's rest (sk[6], quaternion + place). World = own x parent's world (row vectors);
+  skin = inverse(bind) x world. The per-bone "A*q*B, C*pos+d" of hiro_anim_calib.json only existed because the bind
+  matrices were read with their axes in the wrong order (stored z, y, x). On Hiro's exactly measured bones: 0.00 degrees off.
+- **boneId -> bone is the skeleton's own 256-byte table, but of the SAME LEVEL as the .ANM.** Ids up to 67 are the same
+  everywhere; the dynamic ones (face, cape, beard, ponytail; 92 and up) are dealt out anew per level. With another level's
+  table the jaw gets the mouth corner's track.
+- A clip can be made for another body (Ninja Master's set: 327 of 340 for the small ninjas' body; Futo's: 53 of 234).
+- Things hang on their bone with no offset of their own: the rope on "weapon attach back", the knot on HEAD, held weapons on
+  the hand attachers. Hiro's sword on his back is the exception (an offset not found in the files yet).
+
+## 2026-12-15 (later): THE BLOCKS, THE CHARACTERS' LISTS, AND THE KEYS
+
+The file is blocks from +0x10: `u32 kind, u32 size (high bit = flag)`, the next one at +size. Read by the studio's `io/Anim.cs`; all 22 levels.
+
+- **Kind 5**: a set's clip list. **Kind 6**: one per character: its name (`anmcol:animationdatabase#Ninja`, padded to 4), then u32
+  words: `n` (how many things it can do), the clip entries `clip << 16 | when` (each thing's in a row, the last one of a row has
+  low byte 0), a 0, `N`, and N byte offsets from `n` on (-1 = this character cannot do it), one per thing. ⚠ `n` is NOT the
+  number of clips: reading n entries lost a third of Hiro's.
+- **Kind 7**: the names of the N things ("/Movement/Run/Forward"): count, then (u16 text offset, u16 id), then the text.
+- **when**: bits 4-6: 1 = only armed (`SetIsArmed`), 2 = only unarmed, 0 = either way; bit 7 another condition; low 4 bits = weight.
+- **Kind 4**: the clips: count @+8, data size @+12, bone names' text @+16, clip names' text @+20, morph names' text @+24. Headers from
+  block+0x3c, 0x50 each; data after them.
+- Clip header: frames u16 @+2, fps u16 @+4, **key count u16 @+6**, data @+0xc, **keys @+0x10** (from the data's start), +0x30 = place in the
+  .SND file (the clip's sounds; not read).
+- **Keys** (the code's "meta keys"), 8 bytes: u32 what, u16 frame, u16 0xFFFF. From the E3 prototype's
+  `ZQuicktimeEventHandler::StartEventsFromAnimHeader`/`UpdateAnimation` and `ZNinjaCloseCombatAttack::OnMetaKey`: 6 = sword out, 7 = sword
+  away (boss moves; in the hat clips the hat), 13/14 = a blow starts/ends, 34/35 = the weapon's trail starts/ends, 41 to 47 and 60 = the
+  buttons to press.
+- Nearly all of a character's clips are in one level's file; the rest (story scenes) are a few in each of the others
+  (Hiro 470 = 450 in C09_BossFight + 20 in nine more).
